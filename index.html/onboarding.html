@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verified Rentals Finder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css/onboarding.css">
+</head>
+<body>
+
+    <!-- Screen 1: White Splash Screen -->
+    <section class="splash-screen white-screen active" id="screen1">
+    </section>
+
+    <!-- Screen 2: Dark Green Brand Introduction -->
+    <section class="splash-screen green-screen" id="screen2">
+    </section>
+
+    <!-- Screen 3: Verified Rentals Branding -->
+    <section class="splash-screen brand-screen" id="screen3">
+
+        <div class="brand-content">
+
+            <!-- White House Logo -->
+            <svg class="house-logo" viewBox="0 0 100 100"
+                xmlns="http://www.w3.org/2000/svg">
+
+                <path d="M10 45 L50 12 L90 45"
+                    fill="none"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"/>
+
+                <path d="M22 40 V88 H78 V40"
+                    fill="none"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linejoin="round"/>
+
+                <rect x="42" y="59" width="16" height="29"
+                    fill="none"
+                    stroke="white"
+                    stroke-width="3"/>
+
+            </svg>
+
+            <!-- Brand Name -->
+            <h1>VERIFIED RENTALS</h1>
+
+        </div>
+
+    </section>
+
+
+<!-- Screen 4: Welcome Page -->
+<section class="splash-screen welcome-screen" id="screen4">
+
+    <!-- Left Section: Apartment Image -->
+    <div class="welcome-image">
+        <img src="../assets/apartment-building.jpg"
+             alt="Residential apartment building">
+    </div>
+
+    <!-- Right Section: Welcome Content -->
+    <div class="welcome-content">
+
+        <!-- Verified Rentals Logo -->
+        <div class="welcome-logo">
+            <svg class="welcome-house-logo" viewBox="0 0 100 100"
+                xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 45 L50 12 L90 45"
+                    fill="none" stroke="#064E3B" stroke-width="3"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M22 40 V88 H78 V40"
+                    fill="none" stroke="#064E3B" stroke-width="3"
+                    stroke-linejoin="round"/>
+                <rect x="42" y="59" width="16" height="29"
+                    fill="none" stroke="#064E3B" stroke-width="3"/>
+            </svg>
+            <span>VERIFIED RENTALS</span>
+        </div>
+
+        <div class="welcome-message">
+            <h1>Welcome to Verified Rentals</h1>
+
+            <p>Nigeria's trusted platform for verified rental properties.</p>
+
+            <button type="button" class="get-started-btn">
+                GET STARTED
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SCREEN 5: CHOOSE OPTIONS PAGE -->
+<section class="splash-screen choose-screen" id="screen5">
+
+    <!-- Logo -->
+    <div class="choose-logo">
+        <svg class="choose-house-logo" viewBox="0 0 100 100"
+            xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 45 L50 12 L90 45"
+                fill="none" stroke="#064E3B" stroke-width="3"
+                stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M22 40 V88 H78 V40"
+                fill="none" stroke="#064E3B" stroke-width="3"/>
+            <rect x="42" y="59" width="16" height="29"
+                fill="none" stroke="#064E3B" stroke-width="3"/>
+        </svg>
+        <span>VERIFIED RENTALS</span>
+    </div>
+
+    <!-- Page Introduction -->
+    <div class="choose-heading">
+        <h1>What would you like to do?</h1>
+        <p>Choose how you want to use the platform.</p>
+    </div>
+
+    <!-- User Options -->
+    <div class="choose-options">
+
+        <!-- Find a Place -->
+        <button type="button" class="option-card" id="findPlace">
+
+            <svg class="option-icon" viewBox="0 0 100 100"
+                xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 45 L50 12 L90 45"
+                    fill="none" stroke="currentColor" stroke-width="3"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M22 40 V88 H78 V40"
+                    fill="none" stroke="currentColor" stroke-width="3"/>
+                <rect x="42" y="59" width="16" height="29"
+                    fill="none" stroke="currentColor" stroke-width="3"/>
+                <circle cx="78" cy="25" r="13"
+                    fill="none" stroke="currentColor" stroke-width="3"/>
+                <path d="M88 35 L97 44"
+                    stroke="currentColor" stroke-width="3"
+                    stroke-linecap="round"/>
+            </svg>
+
+            <h2>FIND A PLACE</h2>
+            <p>For people who are looking to rent an apartment.</p>
+        </button>
+
+        <!-- List a Property -->
+        <button type="button" class="option-card" id="listProperty">
+
+            <svg class="option-icon" viewBox="0 0 100 100"
+                xmlns="http://www.w3.org/2000/svg">
+                <rect x="18" y="12" width="64" height="78" rx="5"
+                    fill="none" stroke="currentColor" stroke-width="3"/>
+                <path d="M32 32 H68 M32 48 H68 M32 64 H55"
+                    fill="none" stroke="currentColor" stroke-width="3"
+                    stroke-linecap="round"/>
+                <path d="M62 76 L72 86 L94 62"
+                    fill="none" stroke="currentColor" stroke-width="3"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+
+            <h2>LIST A PROPERTY</h2>
+            <p>For landlords and agents who wants to add properties for rent.</p>
+        </button>
+
+    </div>
+
+</section>
+
+
+
+    <script src="../script.js/onboarding.js"></script>
+</body>
+</html>
