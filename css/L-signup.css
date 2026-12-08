@@ -1,0 +1,234 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+      font-family: "Roboto Condensed", sans-serif;
+    background-color: #FFFFFF;
+}
+
+.signup-page {
+    display: flex;
+    width: 100%;
+    max-width: 1440px;
+    min-height: 100vh;
+    background-color: #FFFFFF;
+    margin: 0 auto;
+}
+
+.signup-img {
+    width: 52.85%;
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 30px;
+    color: #FFFFFF;
+    flex-shrink: 0;
+}
+
+.building-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.signup-img::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.10),
+        rgba(0, 0, 0, 0.65)
+    );
+    z-index: 1;
+    pointer-events: none;
+}
+
+.brand-logo {
+    position: relative;
+    z-index: 2;
+    width: 180px;
+    height: auto;
+    object-fit: contain;
+}
+
+.hero-text {
+    position: relative;
+    z-index: 2;
+    margin-bottom: 15px;
+}
+
+.hero-text h1 {
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 1.2;
+    max-width: 480px;
+    margin-bottom: 14px;
+    color: #FFFFFF;
+}
+
+.hero-text p {
+    font-size: 12px;
+    font-weight: 300;
+    line-height: 1.5;
+    color: #FFFFFF;
+}
+
+.input-field {
+    width: 47.15%;
+    min-width: 0;
+    min-height: 100vh;
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px;
+}
+
+.input-field form {
+    width: 100%;
+    max-width: 571px;
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.form-heading h2 {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: #0A5D4B;
+    margin-bottom: 3px;
+}
+
+.form-heading p {
+    font-size: 14px;
+    color: #0A0808;
+}
+
+.role-section > p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.role-options {
+    display: flex;
+    gap: 12px;
+}
+
+.role-option {
+    width: 112px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    background-color: rgba(1, 185, 78, 0.19);
+    border: 1px solid #009B40;
+    border-radius: 11px;
+    font-size: 13px;
+    cursor: pointer;
+    padding: 0 10px;
+}
+
+.role-option input {
+    accent-color: #039A44;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #0A0808;
+}
+
+.form-group input {
+    width: 100%;
+    height: 48px;
+    padding: 0 14px;
+    border: 1px solid #D4D4D4;
+    border-radius: 11px;
+    outline: none;
+    background-color: #FFFFFF;
+    font-family: inherit;
+    font-size: 13px;
+    color: #0A0808;
+}
+
+.form-group input:focus {
+    border-color: #0A5D4B;
+}
+
+.form-group input::placeholder {
+    color: #939393;
+}
+
+.form-group small {
+    font-size: 11px;
+    color: #939393;
+}
+
+.terms-section {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #0A0808;
+}
+
+.terms-section input {
+    margin-top: 3px;
+    accent-color: #0A5D4B;
+    flex-shrink: 0;
+}
+
+.terms-section a {
+    color: #009B40;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-text a {
+    color: #0A5D4B;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.create-account {
+    width: 100%;
+    height: 50px;
+    background-color: #0A5D4B;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 11px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.create-account:hover {
+    background-color: #084B3E;
+}
+
+.login-text {
+    text-align: center;
+    font-size: 12px;
+    color: #0A0808;
+}

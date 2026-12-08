@@ -1,0 +1,61 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+      font-family: "Roboto Condensed", sans-serif;
+    background-color: #FFFFFF;
+}
+
+a {
+    text-decoration: none;
+}
+
+li {
+    list-style: none;
+}
+
+.side-menu {
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    background-color: #0A5D4B;
+    width: 274px;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.side-menu .brand-logo {
+    position: relative;
+    z-index: 2;
+    width: 50px;
+    height: auto;
+    object-fit: contain;
+    align-items: center;
+    justify-content: center;
+}
+
+.side-menu li {
+    width: 230px;
+    height: 46px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 10px 40px;
+    color:#FFFFFF;
+    display: flex;
+    align-items: center; 
+}
+
+.side-menu li:hover {
+    background-color: #04B85C;
+    color:#FFFFFF
+}
+
+.dashboard-icon {
+    width: 18px;
+    height: 18px;
+    margin-right: 10px;
+}
