@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+</style>
+    <title>Sign up page</title>
+</head>
+<body class="bg-white font-roboto">
+
+    <!-- Left side -->
+    <main class="min-h-screen grid grid-cols-2">
+        <section class="relative min-h-[600px] overflow-hidden">
+            <img class="w-full h-full" src="../assets/Sign up image.jpeg" alt="Image of a house">
+            <div class="absolute object-cover inset-0 bg-linear-to-t from-black/90 to-transparent"></div>
+            <img src="../assets/Logo.png" alt="verified rentals logo" class="absolute top-8 left-10 z-10 w-50 h-auto object-contain">
+
+            <div class="absolute text-white bottom-12 left-10 right-10">
+               <h2 class="text-[32px] font-medium leading-9">Find a place. List a place.<br>Move with confidence.</h2>
+               <p class="font-normal text-base mt-4">Nigeria's trusted platform for verified rental properties.</p>
+            </div>
+        </section>
+       
+
+        <!-- Right side -->
+        <section class="bg-white flex items-center justify-start px-8 py-6">
+            <div class="w-full max-w-md absolute top-20 mb-5">
+                <h2 class="text-black font-bold text-[32px]">Welcome to Verified Rentals</h2>
+                <p class="text-black text-base font-normal leading-4 text-[14px] leading-4 mx-[-4px] px-2">Sign in to your account</p>
+            </div>
+
+            <form>
+                <div class="mt-40">
+                    <label for="email" class=" block mb-2 text-sm font-bold text-black mx-1">Email Address</label>
+                    <input type="email" name="email" placeholder="admin@verified.com" class="w-[571px] h-[45px] border border-gray-300 rounded-xl py-2 px-4">
+                </div>
+                <div class="mb-6">
+                    <label for="password" class="block mb-2 mt-5 text-sm font-bold text-black mx-1">Password</label>
+                    <input type="password" name="password" placeholder="**********" class="w-[571px] h-[45px] border border-gray-300 rounded-xl py-2 px-4 pb-1">
+                </div>
+
+                <div class="flex items-center justify-between mb-6">
+                    <label class="flex items-center gap-2 text-sm font-bold">
+                        <input type="checkbox" name="remember" class="w-4 h-4 accent-[0a5d4b]"/>
+                        Remember me
+
+                    </label>
+                    
+                    <a href="#" class="text-sm text-[#0a5d4b] font-bold hover:underline">Forgot password?</a>
+                </div>
+
+                <button type="submit" class="w-[571px] h-[45px] bg-[#0a5d4b] font-bold text-white py-2 px-4 rounded-lg hover:bg-white hover:text-black hover:border-2 hover:border-[#0a5d4b]">Log In</button>
+                  
+                <!-- Horizontal line -->
+                <div class="flex items-center gap-15 my-4 w-[571px]">
+                    <hr class="flex-1 h-[1.5px] border-0 bg-gray-400">
+                    <span class="text-sm text-gray-400 font-semibold whitespace-nowrap">Or continue with</span>
+                    <hr class="flex-1 h-[1.5px] border-0 bg-gray-400">
+                </div>
+
+                <!-- Social login buttons -->
+                <div class="flex items-center justify-center gap-20 mt-4">
+                    <button type="button" class="h-[60px] w-[180px] border border-gray-400 rounded-lg bg-white flex items-center justify-center hover:bg-gray-300">
+                        <img src="../assets/Google icon.png" alt="Google logo" class="w-[18px] h-[18px] mr-2">
+                    </button>
+
+                    <button type="button" class="w-[180px] h-[60px] border border-gray-400 rounded-lg bg-white flex items-center justify-center hover:bg-gray-300">
+                        <img src="../assets/facebook.png" alt="Facebook logo" class="w-[18px] h-[18px] mr-2">
+                    </button>
+                </div>
+
+                <div class="flex items-center justify-center mt-6">
+                    <p class="font-bold">Don't have an account? <a href="#" class="text-[#0a5d4b] font-bold hover:underline">Register</a></p>
+                </div>
+            </form>
+            
+            
+        </section>
+    </main>
+    
+</body>
+</html>
