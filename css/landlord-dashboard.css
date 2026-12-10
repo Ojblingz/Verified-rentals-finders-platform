@@ -1,0 +1,828 @@
+
+/* GENERAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+}
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 329px;
+    min-height: 100vh;
+    background-color: #0A5D4B;
+    padding: 40px 19px 25px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+/* LOGO */
+.sidebar-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 55px;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.logo-icon {
+    width: 24px;
+    height: 24px;
+}
+
+/* NAVIGATION */
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.nav-item {
+    height: 48px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 12px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 7px;
+    position: relative;
+}
+
+.nav-item.active {
+    background-color: rgba(0, 255, 105, 0.56);
+    box-shadow: 5px 4px 10.9px rgba(0, 0, 0, 0.25);
+}
+
+.nav-item:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.nav-item.active:hover {
+    background-color: rgba(0, 255, 105, 0.56);
+}
+
+/* ENQUIRY NOTIFICATION */
+.notification-dot {
+    width: 22px;
+    height: 22px;
+    background-color: #ff3030;
+    color: #ffffff;
+    border-radius: 50%;
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* BOTTOM MENU */
+.sidebar-bottom {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* PROFILE */
+.sidebar-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 12px;
+}
+
+.profile-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #EFE9E9;
+    color: #0A5D4B;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+}
+
+
+
+
+/* MAIN CONTENT */
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 40px 24.33px 40px 40px;
+    background-color: #ffffff;
+}
+
+/* TOP NAVBAR */
+.top-navbar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+/* SEARCH BOX */
+.search-box {
+    width: 653px;
+    max-width: 100%;
+    height: 61px;
+    border: 1px solid #939393;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    padding: 0 18px;
+}
+
+.search-icon {
+    font-size: 23px;
+    color: #939393;
+    margin-right: 12px;
+}
+
+.search-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    font-weight: 500;
+    color: #4F5B67;
+}
+
+.search-box input::placeholder {
+    color: rgba(79, 91, 103, 0.54);
+}
+
+/* RIGHT NAVIGATION */
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* NOTIFICATION BUTTON */
+.notification-button {
+    position: relative;
+    border: none;
+    background: transparent;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.notification-count {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    background-color: #E32636;
+    color: #ffffff;
+    font-size: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* PROFILE */
+.navbar-profile {
+    height: 64px;
+    width: 248px;
+    padding: 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: transparent;
+    border-radius: 15px;
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.navbar-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: transparent;
+}
+
+.navbar-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.dropdown-arrow {
+    width: 9px;
+    height: 9px;
+    border-right: 2px solid #000000;
+    border-bottom: 2px solid #000000;
+    transform: rotate(45deg);
+    margin-top: -5px;
+}
+
+
+
+/* WELCOME BANNER */
+.welcome-banner {
+    width: 100%;
+    min-height: 137px;
+    margin-top: 35px;
+    padding: 25px 30px;
+
+    background-image:
+        linear-gradient(
+            rgba(10, 93, 75, 0.25),
+            rgba(10, 93, 75, 0.25)
+        ),
+        url("../assets/landlord-building.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-radius: 14px;
+    box-shadow: 4px -4px 6.5px rgba(0, 0, 0, 0.25);
+
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* WELCOME TEXT */
+.welcome-text {
+    position: relative;
+    z-index: 2;
+}
+
+.welcome-text h1 {
+    color: #FFFFFF;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.welcome-text p {
+    color: #FAFAFA;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+
+/* DASHBOARD STATISTICS */
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+/* INDIVIDUAL STAT CARD */
+.stat-card {
+    height: 85px;
+    min-height: 85px;
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5E5;
+    border-radius: 9px;
+    padding: 8px 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06);
+}
+
+/* STAT ICON */
+.stat-icon {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    border-radius: 50%;
+    background-color: #E8F5F0;
+    color: #0A5D4B;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+}
+
+/* STAT INFORMATION */
+.stat-info h2 {
+    font-size: 24px;
+    font-weight: 650;
+    color: #000000;
+    margin-bottom: 1px;
+}
+
+.stat-info p {
+    font-size: 12px;
+    font-weight: 500;
+    color: #000000;
+}
+
+/* STAT GROWTH */
+.stat-growth {
+    position: absolute;
+    top: 9px;
+    right: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #0A5D4B;
+    font-weight: 600;
+    
+}
+
+.stat-icon svg {
+    width: 25px;
+    height: 25px;
+    display: block;
+}
+
+
+/* SECTION HEADING */
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.section-heading h2 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #000000;
+}
+
+.section-heading a {
+    font-size: 16px;
+    font-weight: 500;
+    color: #0A5D4B;
+    text-decoration: none;
+}
+
+
+/* PROPERTY CONTAINER */
+.property-container {
+    display: flex;
+    gap: 100px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+/* PROPERTY CARD */
+.property-card {
+    width: 350px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    overflow: hidden;
+   
+}
+
+/* PROPERTY IMAGE */
+.property-image {
+    width: 100%;
+    height: 232px;
+    overflow: hidden;
+}
+
+.property-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* PROPERTY DETAILS */
+.property-details {
+    min-height: auto;
+    padding: 12px 15px;
+    background-color: #FFFFFF;
+}
+
+.property-details h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0A5D4B;
+    margin-bottom: 8px;
+}
+
+.property-details p {
+    font-size: 14px;
+    color: #555555;
+    margin-bottom: 10px;
+}
+
+.property-details h4 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 15px;
+}
+
+/* PROPERTY ACTION BUTTONS */
+.property-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+     background-color: #FFFFFF;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+PROPERTY ACTION BUTTONS
+.property-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.property-actions button {
+    flex: 1;
+    padding: 6px 4px;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    background-color: transparent;
+    color: #000000;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.edit-btn span {
+    display: inline-block;
+    transform: rotate(190deg);
+    margin-right: 4px;
+}
+
+.property-actions button:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+
+
+/* RECENT ENQUIRIES SECTION */
+.enquiries-section {
+    width: 228px;
+    height: auto;
+    background-color: transparent;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.12);
+    overflow: visible;
+    padding-bottom: 15px;
+}
+
+.enquiry-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px;
+}
+/* ENQUIRIES HEADING */
+.enquiries-heading {
+    height: 66px;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    white-space: nowrap;
+    border-bottom: 1px solid #E5E5E5;
+}
+
+.enquiries-heading h2 {
+    font-size: 13px;
+    font-weight: 600;
+    color: #000000;
+    white-space: nowrap;
+}
+
+.enquiries-heading .view-all-link {
+    font-size: 10px;
+    gap: 3px;
+    white-space: nowrap;
+}
+
+.enquiries-heading .view-all-link span {
+    font-size: 13px;
+}
+
+/* ENQUIRY LIST */
+.enquiry-list {
+    display: flex;
+    flex-direction: column;
+}
+
+/* INDIVIDUAL ENQUIRY */
+.property-container {
+    display: flex;
+    gap: 25px;
+    margin-top: 58.83px;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+}
+
+.enquiry-item h3 {
+    font-size: 13px;
+    font-weight: 600;
+    color: #000000;
+    margin-bottom: 4px;
+}
+
+.enquiry-item p {
+    font-size: 11px;
+    color: #555555;
+    margin-bottom: 4px;
+}
+
+.enquiry-item span {
+    font-size: 10px;
+    color: #777777;
+}
+
+
+/* LOWER DASHBOARD LAYOUT */
+.dashboard-lower-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 228px;
+    gap: 20px;
+    align-items: start;
+    margin-top: 35px;
+}
+
+/* YOUR PROPERTIES SECTION */
+.properties-section {
+    margin-top: 0;
+}
+
+
+/* ENQUIRY NAME AND NEW TAG */
+.enquiry-name {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.new-tag {
+    background-color: #00FFC8;
+    color: #000000;
+    font-size: 9px;
+    font-weight: 500;
+    padding: 3px 6px;
+    border-radius: 4px;
+}
+
+.view-all-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #0A5D4B;
+    text-decoration: none;
+}
+
+.view-all-link span {
+    font-size: 20px;
+}
+
+
+
+.bell-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bell-icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+
+.enquiry-item {
+    position: relative;
+}
+
+.enquiry-arrow {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 12px !important;
+    color: #0A5D4B !important;
+    cursor: pointer;
+}
+
+
+
+/* ENQUIRY PROFILE LAYOUT */
+.enquiry-item {
+    height: 58px;
+    min-height: 58px;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5E5;
+    border-radius: 8px;
+}
+
+/* ENQUIRY PROFILE IMAGE */
+.enquiry-avatar {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+/* ENQUIRY DETAILS */
+.enquiry-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.enquiry-details h3 {
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.enquiry-details p {
+    font-size: 10px;
+}
+
+.enquiry-details > span {
+    font-size: 9px;
+}
+
+
+
+
+
+/* RESPONSIVE DASHBOARD */
+
+/* TABLETS AND SMALL LAPTOPS */
+@media (max-width: 1200px) {
+
+    .main-content {
+        padding: 25px;
+    }
+
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-lower-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .enquiries-section {
+        width: 100%;
+    }
+
+    .property-container {
+        flex-wrap: wrap;
+    }
+}
+
+/* MOBILE DEVICES */
+@media (max-width: 768px) {
+
+    .dashboard-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+        padding: 20px;
+    }
+
+    .sidebar-logo {
+        margin-bottom: 20px;
+    }
+
+    .sidebar-menu {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .nav-item {
+        height: 42px;
+        font-size: 13px;
+        gap: 8px;
+    }
+
+    .sidebar-bottom {
+        margin-top: 15px;
+    }
+
+    .sidebar-profile {
+        margin-top: 5px;
+    }
+
+    .main-content {
+        padding: 20px 15px;
+    }
+
+    .top-navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .navbar-right {
+        width: 100%;
+        justify-content: flex-end;
+    }
+
+    .welcome-banner {
+        margin-top: 20px;
+        padding: 20px;
+    }
+
+    .welcome-text h1 {
+        font-size: 26px;
+    }
+
+    .welcome-text p {
+        font-size: 14px;
+    }
+
+    .stats-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .stat-card {
+        min-width: 0;
+        padding: 8px;
+    }
+
+    .stat-growth {
+        font-size: 9px;
+        right: 6px;
+    }
+
+    .property-container {
+        justify-content: center;
+    }
+
+    .property-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+/* SMALL PHONES */
+@media (max-width: 480px) {
+
+    .stats-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 20px;
+    }
+
+    .welcome-text h1 {
+        font-size: 22px;
+    }
+
+    .property-image {
+        height: 200px;
+    }
+}
